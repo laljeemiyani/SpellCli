@@ -1,0 +1,62 @@
+# ============================================
+# Rust build artifacts
+# ============================================
+/target
+# Cargo.lock kept for reproducible binary builds
+
+# ============================================
+# IDE & editor
+# ============================================
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================
+# OS files
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# SpellCli-specific
+# ============================================
+
+# User config (users should create their own)
+.spellclirc.yaml
+spellclirc.yaml
+
+# Temporary audio files (voice input)
+*.wav
+*.pcm
+*.mp3
+
+# Whisper model files (large binaries)
+/models/
+*.bin
+*.ggml
+
+# Dictionaries (download separately)
+/dictionaries/
+
+# Logs
+*.log
+
+# Build reports
+BUILD_REPORT.md
+
+# ============================================
+# Testing & benchmarking
+# ============================================
+/coverage/
+/criterion/
+
+# ============================================
+# Environment & secrets
+# ============================================
+.env
+.env.local
+*.pem
+*.key
